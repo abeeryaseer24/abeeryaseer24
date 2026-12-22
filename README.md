@@ -16,6 +16,9 @@ A launch vehicle ascent simulator with 3D flight, telemetry, avionics models and
 **[Benchnote](https://github.com/abeeryaseer24/Hardware-Simulator)** ([live](https://abeeryaseer24.github.io/Hardware-Simulator/))
 A virtual breadboard for lab experiments, with 30 real 74xx chips, analog parts and bench instruments.
 
+**[City Traffic Signal Control](https://github.com/abeeryaseer24/eee-lab-circuits/tree/main/smart-traffic-control)**
+A traffic light controller built from logic gates in LTspice, with emergency vehicle priority, and a MATLAB study of signal timing over 16 junctions. Skills: digital logic design, circuit simulation, MATLAB modelling.
+
 ## Working on
 
 Machine learning for grids and race cars, and a first research paper.
