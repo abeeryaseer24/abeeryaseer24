@@ -17,7 +17,10 @@ A launch vehicle ascent simulator with 3D flight, telemetry, avionics models and
 A virtual breadboard for lab experiments, with 30 real 74xx chips, analog parts and bench instruments.
 
 **[City Traffic Signal Control](https://github.com/abeeryaseer24/eee-lab-circuits/tree/main/smart-traffic-control)**
-A traffic light controller built from logic gates in LTspice, with emergency vehicle priority, and a MATLAB study of signal timing over 16 junctions. Skills: digital logic design, circuit simulation, MATLAB modelling.
+A traffic light controller built from logic gates in LTspice, with emergency vehicle priority, and a MATLAB study of signal timing over 16 junctions. Skills: digital logic design, circuit simulation, MATLAB modelling. [Report (PDF)](https://github.com/abeeryaseer24/eee-lab-circuits/blob/main/smart-traffic-control/docs/City_Traffic_Signal_Control.pdf)
+
+**[Power and Traffic Studies for Bangladesh](https://github.com/abeeryaseer24/eee-lab-circuits/tree/main/bangladesh-studies)**
+MATLAB simulations of load shedding to prevent blackouts, solar and battery backup sizing, and signal timing for mixed traffic in Dhaka. Skills: power system dynamics, energy storage sizing, traffic modelling. [Report (PDF)](https://github.com/abeeryaseer24/eee-lab-circuits/blob/main/bangladesh-studies/docs/Power_and_Traffic_Studies_Bangladesh.pdf)
 
 ## Working on
 
