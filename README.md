@@ -7,6 +7,9 @@ EEE undergraduate at IUT. I build simulators and machine learning tools for powe
 **[F1 Podium Predictor](https://github.com/abeeryaseer24/f1-podium-predictor)** ([live app](https://f1-podium-predictor1.streamlit.app/))
 Predicts the full finishing order of every Formula 1 race. A GitHub Actions pipeline locks the prediction after qualifying, scores it after the race and retrains on the result. The app also has 3D race replays, a pit-stop strategist and a lap simulator.
 
+**[Lid-Driven Cavity Solver](https://github.com/abeeryaseer24/lid-driven-cavity)**
+A 2D incompressible Navier-Stokes solver written from scratch in C++ and checked against the Ghia et al. and Erturk et al. benchmarks. Skills: CFD, numerical methods, multigrid, C++.
+
 **[Blackstart](https://github.com/abeeryaseer24/Power-Systems)** ([live](https://power-systems-dusky.vercel.app))
 A power system simulator that runs in the browser. It covers 17 real transmission networks, 24 historical blackouts and city models that follow the grid into the metro, water and hospitals. The repo also holds the forecasting, GNN and dispatch code and two write-ups.
 
